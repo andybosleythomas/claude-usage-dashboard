@@ -822,3 +822,41 @@ and materially updates what's already recorded above.
   covered in the 2026-10-18 and 2026-10-25 entries.
 
 No commit-worthy update found this cycle beyond this note.
+
+## Research update - 2026-11-22
+
+Weekly check against this file's last entry (2026-11-15, 7 days prior). Searched
+all five areas: competitor dashboards (GitHub Copilot's admin surface, Cursor,
+minware, Sourcegraph Cody, Claude Code's own analytics/changelog, ccusage),
+engineering-intelligence platforms (LinearB, Jellyfish, DX, Swarmia),
+AI-coding productivity research, freelance billing tools (Bonsai, HoneyBook,
+Dubsado, Ignition/Practice Ignition), and simple anomaly/forecasting
+techniques. Nothing found this cycle post-dates this file's tracking window
+and materially updates what's already recorded above.
+
+GitHub Copilot's impact dashboard shows no changelog entry past the 22 Oct
+2026 industry-comparison section already recorded in the 2026-11-08 entry.
+Claude Code's November point releases (v2.1.317's gateway cost-reporting API,
+v2.1.318's sign-in-expiry warnings) are the same items already cited in the
+2026-11-08 entry; a claimed TechCrunch piece on Anthropic shipping "cost
+intelligence tools" (28 Oct 2026) could not be located or verified this
+cycle, so it isn't recorded. Cursor, Sourcegraph Cody, minware, and ccusage
+turned up no dashboard/billing changes dated after 15 Nov 2026 — the
+Cursor cost-detail/usage-tab items surfacing again this week are the same
+May–August 2026 changes already dismissed as out-of-window in the 2026-11-15
+entry. No new report from LinearB, Jellyfish, DX, or Swarmia this cycle.
+On AI-coding productivity research, the NBER "Writing Code vs. Shipping
+Code" paper, the METR July-2025/Feb-2026 findings, and a Cui-et-al.-shaped
+~4,867-developer tenure field experiment all resurfaced, but each is the
+same finding already cited in this file's earlier entries (2026-09-13,
+2026-08-23/2026-09-06 respectively), not a new study. Freelance billing
+tools (Bonsai, HoneyBook, Dubsado, Ignition/Practice Ignition) confirmed
+still shipped no AI-coding-specific billing feature — Ignition's AutoCollect
+invoice-import feature is general accounts-receivable automation, not an
+AI-usage billing feature. On anomaly/forecasting techniques, this cycle's
+search surfaced the same Snowflake native-detector, Databricks system-table,
+GCP BigQuery ML (ARIMA_PLUS), and BMW/Prophet patterns already covered in the
+2026-10-18/2026-10-25 entries — still ML-pipeline-shaped rather than suited
+to this dashboard's simple SQL z-score, so nothing new to adopt.
+
+No commit-worthy update found this cycle beyond this note.
