@@ -860,3 +860,101 @@ GCP BigQuery ML (ARIMA_PLUS), and BMW/Prophet patterns already covered in the
 to this dashboard's simple SQL z-score, so nothing new to adopt.
 
 No commit-worthy update found this cycle beyond this note.
+
+## Research update - 2026-11-29
+
+Weekly check against this file's last entry (2026-11-22, 7 days prior). Searched
+all five areas: competitor dashboards (GitHub Copilot's admin surface, Cursor,
+minware, Sourcegraph Cody, Claude Code's own analytics/changelog, ccusage),
+engineering-intelligence platforms (LinearB, Jellyfish, DX, Swarmia),
+AI-coding productivity research, freelance billing tools (Bonsai, HoneyBook,
+Dubsado, Ignition/Practice Ignition), and simple anomaly/forecasting
+techniques.
+
+- **Engineering-intelligence platforms / AI-coding productivity research —
+  one previously-missed report, genuinely relevant to this dashboard's
+  cache-cost breakdown.** DX's ["State of AI Impact in Engineering: Q3
+  2026"](https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report/)
+  report (500+ R&D companies, Jul–Sep 2026 data, published 14 Oct 2026 per
+  [DX's own announcement](https://getdx.com/news/new-dx-data-finds-94-of-ai-token-usage-is-re-reading-existing-context/))
+  slipped past six consecutive weekly checks (2026-10-18 through 2026-11-22)
+  despite predating all of them — same situation as the Jellyfish report
+  caught late in the 2026-11-08 entry and the GitHub industry-comparison
+  feature caught late in that same entry. Its headline finding: **94% of AI
+  token usage goes to re-reading existing context rather than generating new
+  code** — directly relevant to this dashboard's cache-cost breakdown (input/
+  output/cache-write/cache-read as separate components, per the "what got
+  built" summary above), since it's independent confirmation that the
+  cache-read line is the dominant cost driver in real AI-coding workloads,
+  not a minor technical footnote. The report also found organizations with
+  the highest AI-code volume waited **105% longer for a first PR review**
+  than those with the lowest — the same review-bottleneck shape already
+  documented via LinearB/Harvard-Jellyfish in §4 and the 2026-08-23/2026-11-01
+  entries, now with a different metric (review wait time, not review
+  duration or revision rate) — and that total AI spend growth decelerated to
+  106% quarter-over-quarter (down from 342% the prior quarter) even as token
+  volume kept climbing, via its "TrueThroughput" complexity-weighted PR
+  metric growing only 19.0% Q2→Q3, the first dip below a ~20–22%/quarter band
+  held for a full year. None of this changes any formula already implemented
+  (§5's anomaly/forecast approach is unaffected), but the 94%-re-reading
+  figure is worth keeping in mind if this dashboard's cache-cost presentation
+  or copy ever gets revisited — it's a case for making the cache-read cost
+  line more prominent, not less.
+- **Competitor dashboards**: no change to GitHub Copilot's impact dashboard
+  beyond the 22 Oct 2026 industry-comparison section already recorded in the
+  2026-11-08 entry. Cursor, Sourcegraph Cody, minware, and ccusage turned up
+  no dashboard/billing changes dated after 22 Nov 2026. Claude Code's
+  changelog shows only version-number inconsistencies across third-party
+  trackers (conflicting reports of v2.1.321/322/325) with no new
+  analytics/billing-relevant feature beyond the v2.1.317 gateway cost-report
+  endpoint already cited in the 2026-11-08 entry.
+- **LinearB / Jellyfish / Swarmia**: no new report this cycle. A Cortex
+  "Engineering in the Age of AI: 2026 Benchmark Report" (incidents-per-PR
+  +23.5%, change-failure-rate +30%) looked promising on first read but its
+  own webinar recap is dated 27 Jan 2026 — well before this file's tracking
+  window, not new, and the same shape of finding (quality cost shifting
+  downstream) is already covered via LinearB/Harvard-Jellyfish in §4.
+- **Freelance billing tools**: Bonsai, HoneyBook, Dubsado, and
+  Ignition/Practice Ignition confirmed still shipped no AI-coding-specific
+  billing feature.
+- **Anomaly/forecasting techniques**: nothing new beyond the ARIMA_PLUS/
+  Prophet/Snowflake-native-detector/Databricks-system-table patterns already
+  covered in prior entries.
+
+Sources: [DX — State of AI Impact in Engineering: Q3 2026 report](https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report/), [DX — new data finds 94% of AI token usage is re-reading existing context](https://getdx.com/news/new-dx-data-finds-94-of-ai-token-usage-is-re-reading-existing-context/), [Cortex — Engineering in the Age of AI: 2026 Benchmark Report](https://www.cortex.io/report/engineering-in-the-age-of-ai-2026-benchmark-report).
+
+Weekly check against this file's last entry (2026-11-15, 7 days prior). Searched
+all five areas: competitor dashboards (GitHub Copilot's admin surface, Cursor,
+minware, Sourcegraph Cody, Claude Code's own analytics/changelog, ccusage),
+engineering-intelligence platforms (LinearB, Jellyfish, DX, Swarmia),
+AI-coding productivity research, freelance billing tools (Bonsai, HoneyBook,
+Dubsado, Ignition/Practice Ignition), and simple anomaly/forecasting
+techniques. Nothing found this cycle post-dates this file's tracking window
+and materially updates what's already recorded above.
+
+GitHub Copilot's impact dashboard shows no changelog entry past the 22 Oct
+2026 industry-comparison section already recorded in the 2026-11-08 entry.
+Claude Code's November point releases (v2.1.317's gateway cost-reporting API,
+v2.1.318's sign-in-expiry warnings) are the same items already cited in the
+2026-11-08 entry; a claimed TechCrunch piece on Anthropic shipping "cost
+intelligence tools" (28 Oct 2026) could not be located or verified this
+cycle, so it isn't recorded. Cursor, Sourcegraph Cody, minware, and ccusage
+turned up no dashboard/billing changes dated after 15 Nov 2026 — the
+Cursor cost-detail/usage-tab items surfacing again this week are the same
+May–August 2026 changes already dismissed as out-of-window in the 2026-11-15
+entry. No new report from LinearB, Jellyfish, DX, or Swarmia this cycle.
+On AI-coding productivity research, the NBER "Writing Code vs. Shipping
+Code" paper, the METR July-2025/Feb-2026 findings, and a Cui-et-al.-shaped
+~4,867-developer tenure field experiment all resurfaced, but each is the
+same finding already cited in this file's earlier entries (2026-09-13,
+2026-08-23/2026-09-06 respectively), not a new study. Freelance billing
+tools (Bonsai, HoneyBook, Dubsado, Ignition/Practice Ignition) confirmed
+still shipped no AI-coding-specific billing feature — Ignition's AutoCollect
+invoice-import feature is general accounts-receivable automation, not an
+AI-usage billing feature. On anomaly/forecasting techniques, this cycle's
+search surfaced the same Snowflake native-detector, Databricks system-table,
+GCP BigQuery ML (ARIMA_PLUS), and BMW/Prophet patterns already covered in the
+2026-10-18/2026-10-25 entries — still ML-pipeline-shaped rather than suited
+to this dashboard's simple SQL z-score, so nothing new to adopt.
+
+No commit-worthy update found this cycle beyond this note.
