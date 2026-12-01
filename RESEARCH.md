@@ -958,3 +958,69 @@ GCP BigQuery ML (ARIMA_PLUS), and BMW/Prophet patterns already covered in the
 to this dashboard's simple SQL z-score, so nothing new to adopt.
 
 No commit-worthy update found this cycle beyond this note.
+
+## Research update - 2026-12-01
+
+Monthly check against this file's last entry (2026-11-29, 2 days prior) — took a
+broader/deeper pass than the weekly cadence given the short gap, searching back
+for month-over-month trend pieces and quarterly/industry roundups in addition to
+individual news items, across competitor dashboards (GitHub Copilot's admin
+surface, Cursor, minware, Sourcegraph Cody, Claude Code's own analytics/
+changelog, ccusage), engineering-intelligence platforms (LinearB, Jellyfish, DX,
+Swarmia), AI-coding productivity research, freelance billing tools (Bonsai,
+HoneyBook, Dubsado, Ignition/Practice Ignition, AND.co), simple
+anomaly/forecasting techniques, and — not re-checked explicitly since the
+original 2026-08-03/04 pass — consulting billing conventions and AI-billing
+ethics/disclosure norms.
+
+- **Consulting billing conventions / AI-billing ethics — the one genuinely new
+  item this cycle.** The New York State Bar Association's House of Delegates
+  formally adopted **"Legal Ethics Guidelines for Lawyers' Use of Artificial
+  Intelligence"** on 31 Oct 2026, per
+  [FindLaw](https://www.findlaw.com/legalblogs/technologist/new-york-bar-issues-ai-guidelines-on-billing-confidentiality-and-court-filings)
+  and the [NYSBA guidelines PDF itself](https://nysba.org/wp-content/uploads/2026/10/APPROVED-REPORT-AIETC-Ethics-Guidelines-2026-10-23-11AM-V7-FINAL-with-comments.pdf).
+  On billing specifically, it treats the general cost of acquiring/maintaining
+  AI tools as ordinary firm overhead, confirms lawyers cannot bill for time
+  *saved* by AI (only time actually spent), and requires disclosure when
+  AI-related expenses are charged to a specific client matter. This is the
+  same substance as §3's existing ABA Op. 512 / Minnesota Lawyer / My Shingle
+  citations (bill actual time, not a pre-AI benchmark; disclose AI use rather
+  than discount fees for speed; keep tool-cost pass-through as its own line),
+  now reinforced by a formal state-bar-adopted guideline rather than an
+  opinion piece or single-state-bar ethics committee letter — worth noting as
+  the clearest authoritative confirmation yet of the billing posture this
+  dashboard already assumes (AI-usage provenance stays in the internal/audit
+  layer, tool costs aren't a separate client-facing line unless the
+  engagement calls for it). Texas's bar ethics committee reached the same
+  no-billing-for-time-saved conclusion separately, per the same search pass,
+  but with less specificity on how to account for AI use in invoices.
+- **Freelance billing tools**: Ignition announced **WIP Billing and
+  Integrated Time** on 19 Oct 2026
+  ([ignitionapp.com](https://www.ignitionapp.com/news/ignition-expands-how-firms-bill-and-get-paid-with-more-than-15-5-billion-in-revenue-now-earned-through-the-platform))
+  — billable/non-billable time capture against a client/service/work type,
+  WIP review, and normalized time sync from Karbon/Financial Cents/QuickBooks
+  Time/XPM for firms that track time elsewhere. General WIP/time-billing
+  automation, not an AI-usage line item or AI-effort rate card — same
+  conclusion as every prior check in this file (Bonsai, HoneyBook, Dubsado,
+  and Ignition/Practice Ignition still confirmed to have shipped no
+  AI-coding-specific billing feature).
+- **Competitor dashboards**: no change to GitHub Copilot's impact dashboard
+  beyond the 22 Oct 2026 industry-comparison section already recorded in the
+  2026-11-08 entry; Claude Code's changelog shows no dated entry past 10 Nov
+  2026 and no new analytics/billing feature beyond the v2.1.317 gateway
+  cost-report endpoint already cited. Cursor, Sourcegraph Cody, minware, and
+  ccusage turned up no dashboard/billing changes dated after 22 Nov 2026.
+- **Engineering-intelligence platforms**: no new report from LinearB,
+  Jellyfish, DX, or Swarmia this cycle beyond what's already cited.
+- **AI-coding productivity research**: nothing new and verifiable. A dev.to
+  opinion piece citing a "Q3 2026" study claiming 21.7% lower sprint velocity
+  with AI assistants cites no locatable primary source and isn't reliable
+  enough to record. The NBER "Writing Code vs. Shipping Code" paper and the
+  METR RCT are the same findings already cited in earlier entries.
+- **Anomaly/forecasting techniques**: nothing new beyond the z-score/rolling-
+  average-multiplier and ARIMA_PLUS/Prophet/Snowflake-native patterns already
+  covered — a DEV Community write-up on API-cost anomaly detection and a
+  Metabase cost-anomaly-dashboard guide both just restate the same
+  z-score-over-a-daily-rollup approach §5 already implements.
+
+Sources: [NYSBA — Legal Ethics Guidelines for Lawyers' Use of Artificial Intelligence (adopted 31 Oct 2026)](https://nysba.org/wp-content/uploads/2026/10/APPROVED-REPORT-AIETC-Ethics-Guidelines-2026-10-23-11AM-V7-FINAL-with-comments.pdf), [FindLaw — New York bar issues AI guidelines on billing, confidentiality and court filings](https://www.findlaw.com/legalblogs/technologist/new-york-bar-issues-ai-guidelines-on-billing-confidentiality-and-court-filings), [Ignition — expands how firms bill and get paid (WIP Billing and Integrated Time, 19 Oct 2026)](https://www.ignitionapp.com/news/ignition-expands-how-firms-bill-and-get-paid-with-more-than-15-5-billion-in-revenue-now-earned-through-the-platform).
