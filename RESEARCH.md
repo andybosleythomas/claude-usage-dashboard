@@ -1024,3 +1024,68 @@ ethics/disclosure norms.
   z-score-over-a-daily-rollup approach §5 already implements.
 
 Sources: [NYSBA — Legal Ethics Guidelines for Lawyers' Use of Artificial Intelligence (adopted 31 Oct 2026)](https://nysba.org/wp-content/uploads/2026/10/APPROVED-REPORT-AIETC-Ethics-Guidelines-2026-10-23-11AM-V7-FINAL-with-comments.pdf), [FindLaw — New York bar issues AI guidelines on billing, confidentiality and court filings](https://www.findlaw.com/legalblogs/technologist/new-york-bar-issues-ai-guidelines-on-billing-confidentiality-and-court-filings), [Ignition — expands how firms bill and get paid (WIP Billing and Integrated Time, 19 Oct 2026)](https://www.ignitionapp.com/news/ignition-expands-how-firms-bill-and-get-paid-with-more-than-15-5-billion-in-revenue-now-earned-through-the-platform).
+
+## Research update - 2026-12-06
+
+Weekly check against this file's last entry (2026-12-01, 5 days prior). Searched
+all five areas: competitor dashboards (GitHub Copilot's admin surface, Cursor,
+minware, Sourcegraph Cody, Claude Code's own analytics/changelog, ccusage),
+engineering-intelligence platforms (LinearB, Jellyfish, DX, Swarmia, SPACE/DORA),
+AI-coding productivity research, freelance billing tools (Bonsai, HoneyBook,
+Dubsado, Ignition/Practice Ignition), and simple anomaly/forecasting techniques.
+
+- **Competitor dashboards — two previously-missed items, both predating this
+  file's tracking window but never recorded, same situation as the
+  DX/Jellyfish/GitHub items caught late in earlier entries.** First, and most
+  directly relevant to §1's note on Claude Code's own analytics dashboard:
+  Anthropic's **"More visibility and control over Claude spend for admins"**
+  update went GA on 2 Jul 2026
+  ([claude.com changelog](https://claude.com/changelog/enterprise-spend-analytics-and-alerts);
+  [announcement article](https://claude.com/blog/giving-admins-more-visibility-and-control-over-claude-usage-and-spend)).
+  For Enterprise accounts, Claude Code's admin console gained a **"value"
+  tab** that estimates productivity gains, cost per commit, and annual value
+  alongside a **"usage" tab** breaking down cost by SCIM group and by user
+  (output metrics — artifacts created, files edited, skills/connectors used —
+  shown next to cost, filterable by date/team/product/model), a
+  natural-language query box ("which teams increased usage this month") with
+  chart export, and spend alerts (admins notified at 75%/90% of an org spend
+  limit; users alerted at 75%/95% and can request an increase in-app). This
+  is Anthropic's own first-party answer to exactly the kind of
+  cost-vs-productivity framing this dashboard builds from local JSONL logs —
+  worth remembering as the closest thing to a "built-in competitor," even
+  though it's Enterprise-only and server-side (no equivalent for individual
+  Pro/Max/Ultra users, who are this dashboard's actual target). Second,
+  smaller: GitHub's Copilot impact dashboard added **Copilot Chat and VS Code
+  Agent window usage** to its per-feature engagement chart on 6 Nov 2026,
+  renaming the "Passive users" adoption cohort to "Chat-first users" (adoption
+  phases otherwise unchanged) — a continuation of the per-feature-engagement
+  axis already noted in the 2026-09-20 entry, not a new segmentation
+  approach, so recorded here only for completeness
+  ([github.blog changelog](https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage)).
+  Beyond these two, Cursor, minware, Sourcegraph Cody, and ccusage turned up
+  no dashboard/billing changes dated after 22 Nov 2026, and Claude Code's CLI
+  changelog shows only v2.1.333/334 (30 Nov–1 Dec 2026), which changed the
+  autocompaction threshold on 1M-context models — no analytics/billing
+  relevance.
+- **Engineering-intelligence platforms**: no new report from LinearB,
+  Jellyfish, DX, or Swarmia this cycle. SPACE/DORA searches surfaced only
+  vendor commentary pairing the two frameworks for AI-era measurement and a
+  reference to DX Core 4 (announced 16 Apr 2026, already outside any
+  plausible "new" window) — no actual new framework or dated report.
+- **AI-coding productivity research**: nothing new. The Google 96-engineer
+  trial, an open-source-maintainer RCT, the Anthropic skill-formation study,
+  and a 151-participant maintainability trial all resurfaced, but each is
+  either already cited in this file's earlier entries or (for the
+  open-source RCT, sourced only to a LinkedIn summary) not reliable enough
+  to add.
+- **Freelance billing tools**: Bonsai, HoneyBook, Dubsado, and
+  Ignition/Practice Ignition confirmed still shipped no AI-coding-specific
+  billing feature since the Ignition WIP-billing item already recorded
+  2026-12-01.
+- **Anomaly/forecasting techniques**: nothing new beyond the
+  z-score/rolling-average and Snowflake-ANOMALY_DETECTION/BigQuery-ARIMA_PLUS/
+  Oracle-DBMS_DATA_MINING patterns already covered in prior entries — all
+  still platform-specific ML pipelines, not a fit for this dashboard's plain
+  SQL approach.
+
+Sources: [Claude — More visibility and control over Claude spend for admins (changelog, GA 2 Jul 2026)](https://claude.com/changelog/enterprise-spend-analytics-and-alerts), [Claude — Giving admins more visibility and control over Claude spend](https://claude.com/blog/giving-admins-more-visibility-and-control-over-claude-usage-and-spend), [GitHub — Copilot impact dashboard adds chat and VS Code agent usage (6 Nov 2026)](https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage).
