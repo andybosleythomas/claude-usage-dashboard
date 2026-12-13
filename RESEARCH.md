@@ -1089,3 +1089,50 @@ Dubsado, Ignition/Practice Ignition), and simple anomaly/forecasting techniques.
   SQL approach.
 
 Sources: [Claude — More visibility and control over Claude spend for admins (changelog, GA 2 Jul 2026)](https://claude.com/changelog/enterprise-spend-analytics-and-alerts), [Claude — Giving admins more visibility and control over Claude spend](https://claude.com/blog/giving-admins-more-visibility-and-control-over-claude-usage-and-spend), [GitHub — Copilot impact dashboard adds chat and VS Code agent usage (6 Nov 2026)](https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage).
+
+## Research update - 2026-12-13
+
+Weekly check against this file's last entry (2026-12-06, 7 days prior). Searched
+all five areas: competitor dashboards (GitHub Copilot's admin surface, Cursor,
+minware, Sourcegraph Cody, Claude Code's own analytics/changelog, ccusage),
+engineering-intelligence platforms (LinearB, Jellyfish, DX, Swarmia, SPACE/DORA),
+AI-coding productivity research, freelance billing tools (Bonsai, HoneyBook,
+Dubsado, Ignition/Practice Ignition), and simple anomaly/forecasting techniques.
+Nothing found this cycle post-dates this file's tracking window and materially
+updates what's already recorded above.
+
+GitHub Copilot's impact dashboard shows no changelog entry past the 6 Nov 2026
+chat/VS-Code-agent-usage addition already recorded in the 2026-12-06 entry.
+Cursor, Sourcegraph Cody (renamed/merged into "Sourcegraph Analytics," already
+reflected by prior entries), minware, and ccusage turned up no dashboard/billing
+changes dated after 6 Dec 2026 — ccusage shipped a v20 Rust-core rewrite and
+broadened multi-agent support (Codex, Gemini CLI, Copilot CLI, and others) at
+some point this year, but that's a performance/compatibility change, not a new
+billing or dashboard feature, and no date in this session's search results
+placed it inside this file's tracking window regardless. Claude Code's CLI
+changelog shows only point releases (v2.1.333/334, v2.1.340/341, 1–9 Dec 2026) —
+sandboxed-credential isolation, a custom-header helper for gateway auth, and
+MCP sign-in port handling — all CLI/agent-workflow ergonomics, not
+analytics/billing surfaces, same exclusion basis as every prior entry's
+treatment of CLI point releases. No new report from LinearB, Jellyfish, DX, or
+Swarmia this cycle, and no new SPACE/DORA publication. On AI-coding
+productivity research, the Harvard/Jellyfish study already cited in the
+2026-11-01 entry resurfaced with named authors (Fiona Chen and James Stratton)
+and an apparent 7 Nov 2026 revision — but secondary coverage disagrees sharply
+on the dataset (445 million vs. ~300 million work events, 655 vs. 700+ firms,
+Jan 2021–Aug 2026 vs. Jan 2021–Mar 2026) and on the headline figures (30%/20%/23%
+lift in LOC/commits/PRs in one summary vs. the 2026-11-01 entry's own
+12%/9%/30%/12% split by assistant-vs-agent) — not reliable enough to update or
+restate what's already recorded, consistent with this file's standing practice
+of declining to cite a finding until its primary source and numbers settle.
+The NBER "Writing Code vs. Shipping Code" paper surfaced again as background
+corroboration of the same review-bottleneck shape, not as a new study.
+Freelance billing tools (Bonsai, HoneyBook, Dubsado, Ignition/Practice
+Ignition) confirmed still shipped no AI-coding-specific billing feature.
+On anomaly/forecasting techniques, this cycle's search surfaced the same
+BMW/Prophet-with-confidence-interval pattern already covered in the
+2026-10-25 entry, plus generic rolling-mean/z-score and "increase-only
+alerting" guidance that restates rather than extends what §5 already
+implements — nothing new to adopt.
+
+No commit-worthy update found this cycle beyond this note.
